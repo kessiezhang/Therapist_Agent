@@ -1,0 +1,58 @@
+{
+  "patient_id": "MHC-0",
+  "intake_date": "2026-04-26",
+  "notes": [
+    {
+      "date": "2026-04-26",
+      "presenting_issues": [
+        "struggling with mental health",
+        "ineffective coping strategies",
+        "feelings of being lost and helpless",
+        "overwhelming thoughts and emotions"
+      ],
+      "data": "The client reports ongoing struggles with mental health and ineffective coping strategies, including visualization, positive thinking, and medication. They express feelings of being lost, helpless, and overwhelmed by a whirlwind of thoughts and emotions.",
+      "assessment": "The client appears to be experiencing significant distress and confusion, with current coping mechanisms proving ineffective. There is a need for a more structured approach to address their mental health concerns.",
+      "plan": "Introduce cognitive-behavioral therapy techniques to help the client develop more effective coping strategies. Schedule a follow-up session to monitor progress and adjust the treatment plan as necessary.",
+      "risk_flags": [],
+      "interventions_used": [
+        "active listening",
+        "empathy"
+      ]
+    },
+    {
+      "date": "2026-04-26",
+      "presenting_issues": [
+        "overwhelmed with caregiving responsibilities",
+        "struggle to balance duties with personal relationships",
+        "high anxiety levels",
+        "difficulty in setting and maintaining boundaries"
+      ],
+      "data": "The client expressed feeling overwhelmed by caregiving duties and struggles to balance these with personal relationships. They have attempted to communicate their limitations to friends and church members but feel misunderstood. The client reports high anxiety levels, which hinder their ability to focus on self-care.",
+      "assessment": "The client is experiencing significant stress due to caregiving responsibilities and a lack of support from their social network. Their high anxiety levels are exacerbating their difficulty in setting boundaries and prioritizing self-care.",
+      "plan": "Focus on developing effective communication strategies to reinforce boundaries with friends and community members. Introduce anxiety management techniques to help the client manage stress and improve self-care practices.",
+      "risk_flags": [],
+      "interventions_used": [
+        "active listening",
+        "empathy building",
+        "boundary-setting techniques"
+      ]
+    }
+  ],
+  "recurring_themes": [
+    "struggling with mental health",
+    "ineffective coping strategies",
+    "feelings of being lost and helpless",
+    "overwhelming thoughts and emotions",
+    "overwhelmed with caregiving responsibilities",
+    "struggle to balance duties with personal relationships",
+    "high anxiety levels",
+    "difficulty in setting and maintaining boundaries"
+  ],
+  "risk_history": [],
+  "interventions_tried": [
+    "active listening",
+    "empathy",
+    "empathy building",
+    "boundary-setting techniques"
+  ]
+}
